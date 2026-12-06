@@ -5,7 +5,7 @@
 **gorilla tag mod developer**
 **REALLY trusted wowie zowie**
 
-[![Website](https://img.shields.io/badge/blepgames.org-black?style=for-the-badge&logo=googlechrome&logoColor=white)](https://blepgames.org)
+[![Website](https://img.shields.io/badge/peaked.wtf-black?style=for-the-badge&logo=googlechrome&logoColor=white)](https://peaked.wtf)
 [![Discord](https://img.shields.io/badge/picoauth2-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1379867233160921250)
 
 </div>
